@@ -2,9 +2,13 @@
 
 # 🚀 دانلودر حرفه‌ای و ضد-فیلتر یوتیوب (رابط کاربری yt-dlp)
 
-[![Release](https://img.shields.io/github/v/release/Mahdix92/VPN-Friendly-YT-Downloader?color=blue&style=for-the-badge)](https://github.com/Mahdix92/VPN-Friendly-YT-Downloader/releases)
+<div dir="ltr">
 
-**[👉 Click here for English README](README.md)**
+[🇬🇧 English](README.md) | [🇮🇷 فارسی](README-fa.md) | [🇪🇸 Español](README-es.md) | [🇫🇷 Français](README-fr.md) | [🇩🇪 Deutsch](README-de.md) | [🇷🇺 Русский](README-ru.md) | [🇨🇳 中文](README-zh.md)
+
+</div>
+
+[![Release](https://img.shields.io/github/v/release/Mahdix92/VPN-Friendly-YT-Downloader?color=blue&style=for-the-badge)](https://github.com/Mahdix92/VPN-Friendly-YT-Downloader/releases)
 
 یک نرم‌افزار قدرتمند، سبک و **بهینه‌شده برای اینترنت ایران و VPNها**. این برنامه یک رابط کاربری (GUI) گرافیکی و زیبا برای موتور قدرتمند `yt-dlp` است که دانلود از یوتیوب را به ساده‌ترین شکل ممکن تبدیل می‌کند.
 

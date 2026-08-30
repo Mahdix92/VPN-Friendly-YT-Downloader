@@ -1,10 +1,10 @@
 # 🚀 VPN-Friendly YouTube & Playlist Downloader (yt-dlp GUI)
 
+[🇬🇧 English](README.md) | [🇮🇷 فارسی](README-fa.md) | [🇪🇸 Español](README-es.md) | [🇫🇷 Français](README-fr.md) | [🇩🇪 Deutsch](README-de.md) | [🇷🇺 Русский](README-ru.md) | [🇨🇳 中文](README-zh.md)
+
 [![Release](https://img.shields.io/github/v/release/Mahdix92/VPN-Friendly-YT-Downloader?color=blue&style=for-the-badge)](https://github.com/Mahdix92/VPN-Friendly-YT-Downloader/releases)
 [![Python](https://img.shields.io/badge/Python-3.11-yellow?style=for-the-badge&logo=python)](https://python.org)
 [![OS](https://img.shields.io/badge/OS-Windows-informational?style=for-the-badge&logo=windows)](https://microsoft.com)
-
-**[👉 برای خواندن توضیحات فارسی اینجا کلیک کنید (Persian README)](README-fa.md)**
 
 A fast, lightweight, and **VPN-optimized graphical interface (GUI)** for `yt-dlp`. Designed specifically for users with unstable internet connections or those relying on split-tunneling VPNs. 
 
