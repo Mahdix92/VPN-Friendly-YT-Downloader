@@ -18,3 +18,6 @@ Maneja sin esfuerzo grandes listas de reproducción, extrae MP3 automáticamente
 ## 📥 Descarga
 1. Ve a la [página de Releases](https://github.com/Mahdix92/VPN-Friendly-YT-Downloader/releases).
 2. Descarga `YouTubePlaylistDownloader.exe` y ejecútalo directamente.
+
+## 🐛 Problemas y Sugerencias
+Si encuentras algún error o tienes ideas para nuevas funciones, por favor [abre un issue](https://github.com/Mahdix92/VPN-Friendly-YT-Downloader/issues). ¡Las contribuciones son bienvenidas!

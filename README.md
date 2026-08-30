@@ -36,3 +36,6 @@ git clone https://github.com/Mahdix92/VPN-Friendly-YT-Downloader.git
 cd VPN-Friendly-YT-Downloader
 build_exe.bat
 ```
+
+## 🐛 Feedback & Issues
+If you encounter any bugs, have feature requests, or need help, please [open an issue](https://github.com/Mahdix92/VPN-Friendly-YT-Downloader/issues). Pull requests are always welcome!

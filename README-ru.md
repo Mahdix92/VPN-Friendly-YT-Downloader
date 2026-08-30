@@ -18,3 +18,6 @@
 ## 📥 Скачать
 1. Перейдите на страницу [Releases](https://github.com/Mahdix92/VPN-Friendly-YT-Downloader/releases).
 2. Скачайте `YouTubePlaylistDownloader.exe` и запустите.
+
+## 🐛 Отзывы и Ошибки
+Если вы столкнулись с ошибками или у вас есть предложения, пожалуйста, [создайте issue](https://github.com/Mahdix92/VPN-Friendly-YT-Downloader/issues). Будем рады вашим Pull Requests!

@@ -18,3 +18,6 @@ Il gère sans effort de grandes playlists YouTube, extrait automatiquement les M
 ## 📥 Téléchargement
 1. Allez sur la [page des Releases](https://github.com/Mahdix92/VPN-Friendly-YT-Downloader/releases).
 2. Téléchargez `YouTubePlaylistDownloader.exe` et exécutez-le.
+
+## 🐛 Retours et Problèmes
+Si vous rencontrez des bugs ou avez des suggestions, n'hésitez pas à [ouvrir une issue](https://github.com/Mahdix92/VPN-Friendly-YT-Downloader/issues). Les contributions sont les bienvenues !

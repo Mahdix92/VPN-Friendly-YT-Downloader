@@ -19,3 +19,6 @@
 1. 访问 [Releases 页面](https://github.com/Mahdix92/VPN-Friendly-YT-Downloader/releases)。
 2. 下载 `YouTubePlaylistDownloader.exe`。
 3. 直接运行即可，无需安装 Python！
+
+## 🐛 反馈与问题
+如果您遇到任何问题或有功能建议，请随时 [提交 Issue](https://github.com/Mahdix92/VPN-Friendly-YT-Downloader/issues)。非常欢迎您的代码贡献！
